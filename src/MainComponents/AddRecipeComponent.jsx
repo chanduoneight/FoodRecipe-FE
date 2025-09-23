@@ -9,7 +9,7 @@ function AddRecipeComponent() {
     content: "",
     ingredients: "",
     cuisine: "",
-    dietaryTag: "",
+    dietaryTag: "", 
   })
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [isSuccess, setIsSuccess] = useState(false)
